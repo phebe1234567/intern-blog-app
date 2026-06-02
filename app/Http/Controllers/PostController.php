@@ -12,7 +12,7 @@ class PostController extends Controller
         return view('posts.index', compact('posts'));
     }
 
-    public function show($id)
+    public function show(int $id)
     {
         $post = Post::findOrFail($id);
         return view('posts.show', compact('post'));
